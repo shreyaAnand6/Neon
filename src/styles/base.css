@@ -1,0 +1,252 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink-900);
+  background-color: var(--color-surface-warm);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-copper-500);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: var(--z-skip);
+  padding: 0.65rem 1rem;
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  border: 1px solid var(--color-copper-500);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transform: translateY(-200%);
+  transition: transform var(--transition-fast);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+}
+
+/* Brand Mark */
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  line-height: 1;
+}
+
+.brand-mark__symbol {
+  flex-shrink: 0;
+}
+
+.brand-mark__frame {
+  stroke: var(--color-border-on-dark-strong);
+  stroke-width: 1.5;
+}
+
+.brand-mark__monogram {
+  stroke: var(--color-white);
+}
+
+.brand-mark__accent {
+  stroke: var(--color-copper-500);
+}
+
+.brand-mark__dot {
+  fill: var(--color-copper-500);
+}
+
+.brand-mark__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.brand-mark__name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: var(--color-white);
+}
+
+.brand-mark__tagline {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.brand-mark--light .brand-mark__frame {
+  stroke: var(--color-navy-700);
+}
+
+.brand-mark--light .brand-mark__monogram {
+  stroke: var(--color-navy-900);
+}
+
+.brand-mark--light .brand-mark__name {
+  color: var(--color-navy-900);
+}
+
+.brand-mark--light .brand-mark__tagline {
+  color: var(--color-ink-500);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.82rem 1.45rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--primary {
+  background-color: var(--color-copper-600);
+  border-color: var(--color-copper-600);
+  color: var(--color-white);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-copper-700);
+  border-color: var(--color-copper-700);
+}
+
+.btn--outline-light {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.45);
+  color: var(--color-white);
+}
+
+.btn--outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-white);
+}
+
+.btn--ghost-dark {
+  background-color: transparent;
+  border-color: var(--color-border-light);
+  color: var(--color-ink-700);
+}
+
+.btn--ghost-dark:hover {
+  background-color: var(--color-surface-stone);
+  border-color: var(--color-ink-400);
+  color: var(--color-ink-900);
+}
+
+.btn--compact {
+  padding: 0.65rem 1.15rem;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

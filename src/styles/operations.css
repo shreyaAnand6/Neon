@@ -1,0 +1,801 @@
+/* Section-specific editorial layouts: Sections 3–12 */
+
+/* SECTION 3 — Our Comprehensive Services */
+.services-header-row {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.services-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.services-tab {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 20px;
+  gap: var(--space-3);
+  align-items: start;
+  width: 100%;
+  padding: var(--space-5) var(--space-3) var(--space-5) var(--space-2);
+  border: none;
+  border-bottom: 1px solid var(--color-border-light);
+  border-left: 3px solid transparent;
+  background-color: transparent;
+  text-align: left;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.services-tab:hover {
+  background-color: var(--color-surface-warm);
+}
+
+.services-tab.is-active {
+  background-color: var(--color-surface-warm);
+  border-left-color: var(--color-copper-600);
+}
+
+.services-tab__num {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-600);
+  padding-top: 0.25rem;
+}
+
+.services-tab__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.services-tab__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-navy-900);
+}
+
+.services-tab__summary {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--color-ink-500);
+}
+
+.services-tab__arrow {
+  color: var(--color-ink-400);
+  padding-top: 0.3rem;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.services-tab.is-active .services-tab__arrow {
+  color: var(--color-copper-600);
+  transform: translateX(3px);
+}
+
+.services-feature {
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--color-surface-warm);
+}
+
+.services-feature__body {
+  padding: clamp(1.35rem, 2.5vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.services-feature__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-copper-600);
+}
+
+.services-feature__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  font-weight: 600;
+  color: var(--color-navy-900);
+}
+
+.services-feature__summary {
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-ink-700);
+}
+
+.services-feature__note {
+  font-size: var(--text-sm);
+  color: var(--color-ink-500);
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--color-navy-900);
+}
+
+.services-feature__action {
+  padding-top: var(--space-2);
+}
+
+.services-mobile-stack {
+  display: none;
+}
+
+/* SECTION 4 — Asymmetric Product Portfolio Mosaic */
+.portfolio-mosaic {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.portfolio-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: clamp(1.35rem, 2.4vw, 1.85rem);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-top: 2px solid var(--color-navy-900);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition-fast);
+}
+
+.portfolio-item:hover {
+  border-top-color: var(--color-copper-600);
+}
+
+.portfolio-item--lead {
+  grid-column: span 3;
+}
+
+.portfolio-item--standard {
+  grid-column: span 2;
+}
+
+.portfolio-item--wide {
+  grid-column: span 4;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: var(--color-surface-stone);
+  border-top-color: var(--color-copper-600);
+}
+
+.portfolio-item--wide .portfolio-item__content {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.portfolio-item__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.portfolio-item__index {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-ink-400);
+}
+
+.portfolio-item__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  color: var(--color-copper-600);
+  background-color: var(--color-surface-warm);
+}
+
+.portfolio-item__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.portfolio-item__title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-navy-900);
+  line-height: 1.25;
+}
+
+.portfolio-item__desc {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-ink-500);
+}
+
+.portfolio-item__examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  padding-top: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-ink-700);
+}
+
+.portfolio-item__examples li::before {
+  content: '· ';
+  color: var(--color-copper-600);
+  font-weight: 700;
+}
+
+.portfolio-item__cta {
+  align-self: flex-start;
+}
+
+/* SECTION 5 — Procurement Solutions (Deep Navy Split) */
+.procurement-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2.25rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.procurement-split__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.procurement-split__rule {
+  width: 56px;
+  height: 2px;
+  background-color: var(--color-copper-500);
+}
+
+.procurement-split__note {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 44ch;
+}
+
+.procurement-ledger {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--space-8);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.procurement-ledger__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.procurement-ledger__num {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-copper-500);
+  padding-top: 0.25rem;
+}
+
+.procurement-ledger__title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 0.3rem;
+}
+
+.procurement-ledger__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* SECTION 6 — Procurement Network Advantages */
+.advantage-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin-top: clamp(2.25rem, 4vw, 3rem);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.advantage-strip__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 2px solid var(--color-copper-600);
+}
+
+.advantage-strip__index {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-ink-400);
+  letter-spacing: 0.1em;
+}
+
+.advantage-strip__title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-navy-900);
+}
+
+.advantage-strip__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-500);
+}
+
+/* SECTION 7 — Documentation & Compliance Register */
+.doc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.doc-layout__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.doc-schematic {
+  padding: var(--space-5);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+}
+
+.doc-schematic__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-navy-900);
+  margin-bottom: var(--space-3);
+}
+
+.doc-schematic__head svg {
+  color: var(--color-copper-600);
+}
+
+.doc-schematic__svg {
+  width: 100%;
+  height: auto;
+  color: var(--color-navy-900);
+}
+
+.doc-schematic__caption {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--color-ink-500);
+}
+
+.doc-register {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-top: 3px solid var(--color-navy-900);
+  border-radius: var(--radius-sm);
+}
+
+.doc-register__row {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) 24px;
+  gap: var(--space-4);
+  align-items: start;
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.doc-register__row:last-child {
+  border-bottom: none;
+}
+
+.doc-register__code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-warm);
+  border: 1px solid var(--color-border-light);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-navy-900);
+}
+
+.doc-register__title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-navy-900);
+  margin-bottom: 0.2rem;
+}
+
+.doc-register__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-500);
+}
+
+.doc-register__check {
+  color: var(--color-copper-600);
+  padding-top: 0.2rem;
+}
+
+/* SECTION 9 — Quality Assurance Spec Matrix */
+.spec-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--color-border-light);
+  border-left: 1px solid var(--color-border-light);
+}
+
+.spec-matrix__cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: var(--space-5);
+  background-color: var(--color-white);
+  border-right: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.spec-matrix__icon {
+  color: var(--color-copper-600);
+  margin-bottom: 0.2rem;
+}
+
+.spec-matrix__title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-navy-900);
+}
+
+.spec-matrix__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-500);
+}
+
+/* SECTION 10 — End-to-End Supply Chain Flow (Deep Navy) */
+.chain-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-8) var(--space-6);
+}
+
+.chain-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.chain-step__track {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.chain-step__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1.5px solid var(--color-copper-500);
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-copper-500);
+}
+
+.chain-step__connector {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+.chain-step:nth-child(4) .chain-step__connector {
+  opacity: 0.35;
+}
+
+.chain-step__title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.chain-step__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* SECTION 11 — Vertical Trade Timeline */
+.timeline-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2.25rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.timeline-layout__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.timeline-layout__note {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--color-ink-500);
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--color-copper-600);
+}
+
+.vertical-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.vertical-timeline::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 19px;
+  width: 1px;
+  background-color: var(--color-border-light);
+}
+
+.vertical-timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: var(--space-5);
+  padding-bottom: var(--space-7);
+}
+
+.vertical-timeline__item:last-child {
+  padding-bottom: 0;
+}
+
+.vertical-timeline__marker {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  border: 2px solid var(--color-copper-600);
+}
+
+.vertical-timeline__content {
+  padding-top: 0.3rem;
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.vertical-timeline__item:last-child .vertical-timeline__content {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.vertical-timeline__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-navy-900);
+  margin-bottom: 0.3rem;
+}
+
+.vertical-timeline__desc {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-ink-500);
+}
+
+/* SECTION 12 — Warehousing & Distribution Banner + Grid */
+.warehouse-banner {
+  margin-bottom: clamp(2rem, 4vw, 2.75rem);
+}
+
+.warehouse-banner__caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  padding: var(--space-3) var(--space-5);
+  background-color: var(--color-navy-900);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--text-xs);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+
+.warehouse-banner__caption span:first-child {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-copper-500);
+}
+
+.warehouse-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.warehouse-grid__item {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: var(--space-5);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-left: 3px solid var(--color-navy-900);
+  border-radius: var(--radius-sm);
+}
+
+.warehouse-grid__item--wide {
+  grid-column: span 3;
+  border-left-color: var(--color-copper-600);
+}
+
+.warehouse-grid__index {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-copper-600);
+}
+
+.warehouse-grid__title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.warehouse-grid__desc {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-500);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .advantage-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .chain-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .services-split {
+    display: none;
+  }
+
+  .services-mobile-stack {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--color-border-light);
+  }
+
+  .services-stack-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding-block: var(--space-6);
+    border-bottom: 1px solid var(--color-border-light);
+  }
+
+  .services-stack-item__head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .services-stack-item h3 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: var(--color-navy-900);
+  }
+
+  .services-stack-item > p {
+    font-size: var(--text-sm);
+    color: var(--color-ink-500);
+    line-height: 1.6;
+  }
+
+  .portfolio-item--lead,
+  .portfolio-item--standard {
+    grid-column: span 3;
+  }
+
+  .portfolio-item--wide {
+    grid-column: span 6;
+  }
+
+  .procurement-split,
+  .doc-layout,
+  .timeline-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .warehouse-grid__item,
+  .warehouse-grid__item--wide {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 680px) {
+  .portfolio-mosaic,
+  .procurement-ledger,
+  .advantage-strip,
+  .spec-matrix,
+  .chain-grid,
+  .warehouse-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portfolio-item--lead,
+  .portfolio-item--standard,
+  .portfolio-item--wide,
+  .warehouse-grid__item,
+  .warehouse-grid__item--wide {
+    grid-column: span 1;
+  }
+
+  .doc-register__row {
+    grid-template-columns: 62px minmax(0, 1fr);
+    padding: var(--space-4);
+  }
+
+  .doc-register__check {
+    display: none;
+  }
+
+  .chain-step__connector {
+    display: none;
+  }
+}

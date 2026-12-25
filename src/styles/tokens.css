@@ -1,0 +1,80 @@
+:root {
+  /* Core Palette — Deep Navy, Warm Off-White, Restrained Copper */
+  --color-navy-950: #071220;
+  --color-navy-900: #0b1b2e;
+  --color-navy-800: #132842;
+  --color-navy-700: #1d3859;
+  --color-navy-600: #2b4c73;
+
+  --color-white: #ffffff;
+  --color-surface-warm: #f7f5f0;
+  --color-surface-stone: #eeebe3;
+  --color-surface-tint: #f2f4f7;
+
+  --color-ink-900: #102033;
+  --color-ink-700: #2f4256;
+  --color-ink-500: #55677b;
+  --color-ink-400: #7b8a9b;
+
+  --color-copper-600: #c4632d;
+  --color-copper-700: #a54f20;
+  --color-copper-500: #d4743d;
+  --color-copper-100: #f9ede5;
+  --color-copper-border: rgba(196, 99, 45, 0.32);
+
+  --color-border-light: #dedad0;
+  --color-border-subtle: rgba(16, 32, 51, 0.12);
+  --color-border-on-dark: rgba(255, 255, 255, 0.16);
+  --color-border-on-dark-strong: rgba(255, 255, 255, 0.28);
+
+  --color-success-bg: #eef6f1;
+  --color-success-border: #2c6e49;
+  --color-success-text: #1c4e32;
+
+  /* Typography — Editorial Serif Display + Corporate System Sans */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-hero: clamp(2.15rem, 3.8vw, 3.5rem);
+
+  /* Layout & Spacing */
+  --container-max: 1260px;
+  --container-gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --header-height: 76px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii & Elevation */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --shadow-header: 0 4px 20px rgba(7, 18, 32, 0.14);
+  --shadow-panel: 0 20px 44px rgba(7, 18, 32, 0.3);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-standard);
+  --transition-base: 260ms var(--ease-standard);
+
+  /* Layers */
+  --z-base: 1;
+  --z-header: 100;
+  --z-drawer: 95;
+  --z-skip: 200;
+}
